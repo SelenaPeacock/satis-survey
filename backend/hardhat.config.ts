@@ -4,6 +4,8 @@ import "hardhat-deploy";
 import type { HardhatUserConfig } from "hardhat/config";
 import { vars } from "hardhat/config";
 
+// Hardhat configuration for SatisSurvey project
+
 const MNEMONIC: string = process.env.MNEMONIC ?? vars.get(
   "MNEMONIC",
   "test test test test test test test test test test test junk"
