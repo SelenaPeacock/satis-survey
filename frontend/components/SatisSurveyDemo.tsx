@@ -7,7 +7,6 @@ import { useMetaMaskEthersSigner } from "@/hooks/metamask/useMetaMaskEthersSigne
 import { useSatisSurvey } from "@/hooks/useSatisSurvey";
 import { errorNotDeployed } from "./ErrorNotDeployed";
 
-// Main survey component with FHEVM integration
 export const SatisSurveyDemo = () => {
   const { storage: fhevmDecryptionSignatureStorage } = useInMemoryStorage();
   const {

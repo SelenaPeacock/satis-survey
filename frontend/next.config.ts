@@ -2,7 +2,6 @@ import type { NextConfig } from "next";
 
 const repoBasePath = process.env.BASE_PATH || process.env.NEXT_PUBLIC_BASE_PATH || "";
 
-// Next.js configuration for static export
 const nextConfig: NextConfig = {
   output: 'export',
   trailingSlash: true,
